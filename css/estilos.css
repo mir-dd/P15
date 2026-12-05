@@ -1,0 +1,68 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  color: #222;
+  background: #f2f2f2 url(azul.jpg") no-repeat center top fixed;
+  background-size: cover;
+}
+
+header {
+  background-color: #111;
+  color: #fff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 { margin: 0; font-size: 1.6rem; color: #4452a0; }
+
+nav ul { list-style: none; margin: 0; padding: 0; display: flex; gap: 20px; }
+nav a { color: #4452a0; text-decoration: none; font-weight: bold; }
+nav a:hover { color: #4452a0; }
+
+main { max-width: 800px; margin: 30px auto; padding: 0 15px; }
+
+section {
+  background-color: rgba(255, 255, 255, 0.93);
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+}
+h2 { color: #4452a0; margin-top: 0; }
+
+fieldset { margin-bottom: 15px; padding: 12px 18px; border: 1px solid #bbb; border-radius: 6px; }
+legend { font-weight: bold; padding: 0 8px; }
+
+ul { list-style: none; padding-left: 0; }
+li { margin-bottom: 12px; }
+label { display: inline-block; margin-bottom: 4px; }
+
+input[type="text"], input[type="email"], input[type="tel"], textarea, select {
+  width: 100%;
+  max-width: 420px;
+  padding: 8px;
+  border: 1px solid #999;
+  border-radius: 4px;
+}
+select { width: auto; }
+input:focus, textarea:focus, select:focus { outline: 2px solid #4452a0; background-color: #fff8f0; }
+
+input[type="submit"], input[type="reset"] {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+input[type="submit"] { background-color: #4452a0; color: #fff; }
+input[type="reset"] { background-color: #ccc; }
+
+.error { color: #a5e6a7; font-size: 0.9rem; }
+.error span { display: block; margin-top: 3px; }
+.invalido { border-color: #a5e6a7!important; background-color: #ffeaea; }
+
+footer { background-color: #111; color: #fff; text-align: center; padding: 15px; }
